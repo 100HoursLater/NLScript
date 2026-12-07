@@ -1,0 +1,252 @@
+@BOF // how you begin a program
+$/*import here*/ 
+// imports like os, web, ui
+
+// function
+def myFunction():
+ puts "Hello,World!"
+end 
+
+// variables
+x = 0 // integer32
+y = 0.0 // float32
+m = "" // string
+l = '' // char
+u? // boolean 
+
+// control flow
+
+if (/*condition*/):
+ // do something
+end elif (/*condition*/):
+ // do something else
+end else: 
+ // do something
+end 
+
+for i = 1; i less-than-equals 100; i++: 
+    if (i mod 15 == 0):
+     puts "FizzBuzz"
+    end elif (i mod 3 == 0):
+     puts "Fizz"
+    end elif (i mod 5 == 0): 
+     puts "Buzz"
+    end else:
+     puts i
+    end
+end
+
+xy = {} // object
+yx = []; // array
+
+switch (/*expression*/)
+{
+case /*constant expression*/:
+    /* code */
+
+default:
+    
+}
+
+// operators
+
+= // assignment
+== // compare
+!= // not equal
+sub // subtraction
+add // addition
+mult // multiply
+div // divide 
+mod // modulo 
+neg // negate
+
+less-than // <
+more-than // >
+less-than-equals // <=
+more-than-equals // >=
+
+comp-assign-add // +=
+comp-assign-sub // -=
+
+and // logical AND
+or // logical OR
+
+rel // relative 
+
+. // dot notation
+
+// prims
+program // this refers to overall program 
+end // ends something
+true // truth
+false // false
+
+// OOP
+
+class /*identifer*/:
+end;
+
+struct /*identifer*/:
+end;
+
+enum /*indentifer*/:
+ 
+end;
+
+// web lib
+
+web().goto('url here')
+web().request('request here' to 'ip here')
+web().getStatus() 
+web().getStructure()
+
+// relative
+
+if (i == 1 and i rel m): 
+ // do soemthing
+end
+
+// do while
+
+do: 
+ // do something
+end while(/*something*/):
+ // do something
+end
+
+// error checking
+
+err(): 
+ // basic error check
+ if (program == err().status.logic_err):
+  // do something
+ end
+
+ // trad try catch
+    try:
+     // do something
+    end catch:
+     // do something
+    end
+end
+
+// loops
+
+d = ['a',1,2.0];
+
+for_each d.members: 
+ // goes through the array
+end
+
+9.times do:
+ puts "hello, World!"
+end
+
+while(true):
+ // this loops forever
+end
+
+
+// regexp
+
+w = "I love NLScript!"
+
+w.regexp(/A-Za-z0-9/).split(/*index here e.g 5 (middle)*/).remove("string to remove here")
+
+// text
+
+w.at(/*index here e.g -1 (very end)*/)
+w.concat("string here" add "string here")
+w.subcat("string here" sub "string here")
+w.lenOfString // this return the integer length of a string
+w.match("string here") 
+w.matchAll("String here")
+
+
+// os
+
+// file specifics
+os.createFile("file name here",'path here')
+os.readFile("file name here",'path here')
+os.deleteFile("file name here",'path here')
+os.runFile("file name here",'path here')
+os.grabFile("file name here",'path here')
+
+// path specifics
+os.findPath("file name here")
+os.addEnvironmentVariable("EnvVar here")
+
+// folder specifics
+os.listFolder("path here")
+os.createFolder("folder name here",'path here')
+os.deleteFolder("folder name here",'path here')
+os.grabFolder("folder name here",'path here')
+
+// system
+os.getSystemInfo // this returns system info (CPU name & core count, GPU name, OS name, amount of RAM/VRAM, amount of storage)
+os.command("command here") // bash for linux, Zsh for macos, cmd for windows
+os.getUsername // this returns the username of the admin
+os.install("url here") // this installs a file from the internet
+os.getActiveProcesses // this returns the name of and number of Active processes 
+os.getActiveSubProceses // this returns the name of and number of Active sub processes
+os.getDormantProcesses // this returns the name of and number of Dormant processes
+os.getDormantSubProcesses // this returns the name of and number of Dormant sub processes
+
+// UI
+
+ui.createPage(background_color[/*hex code here*/], text_color[/*hex code here*/]).page_text:
+ // text here
+ // tags
+ header_1: "text here"
+ header_2: "text here"
+ header_3: "text here"
+
+ paragraph: "text here"
+
+ // text tags with id
+ header_1, id = "myH1text": "Hello"
+ header_2, id = "myH2text": "Hallo"
+ header_3, id = "myH3text": "Ciao"
+ paragraph, id = "myPtext": "Ni hao"
+
+    button(background_color[/*hex code here*/], button_text = "", id = "id_here").button_action:
+     // do something
+    end
+
+    ui.style():
+        header_1:
+         font_family: 'Noto Sans', sans_serif
+         font_weight: 900px
+         font_size: /*small, medium, large, larger*/
+        end
+        button: 
+            on_hover:
+             hover_shadow: /*hex code*/
+            end
+        end
+        // if you have an id
+        .id_here:
+            on_hover:
+             background_color: /*hex code*/
+            end
+        end
+
+        .myH1text:
+         font_family: 'Inter', sans_serif
+         font_size: large
+         text_align: /*center, end, left, right, start*/
+        end
+    end
+end
+
+
+
+
+
+
+
+
+
+
+
+@EOF // how you end a program
