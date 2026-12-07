@@ -1,5 +1,7 @@
 @BOF // how you begin a program
-$/*import here*/ 
+$os
+$web
+$ui 
 // imports like os, web, ui
 
 // function
@@ -37,16 +39,18 @@ for i = 1; i less-than-equals 100; i++:
 end
 
 xy = {} // object
-yx = []; // array
+yx = [] // array
 
-switch (/*expression*/)
-{
-case /*constant expression*/:
-    /* code */
-
-default:
+switch(/*expression*/):
+    case /*constant expression*/:
+        /*code*/
+    end
+    default:
+        /*code*/
+    end
+end
     
-}
+
 
 // operators
 
@@ -84,23 +88,32 @@ false // false
 // OOP
 
 class /*identifer*/:
-end;
+end
 
 struct /*identifer*/:
-end;
+end
 
 enum /*indentifer*/:
  
-end;
+end
 
 // web lib
 
 web().goto('url here')
 web().request('request here' to 'ip here')
-web().getStatus() 
-web().getStructure()
+web().getStatus
+web().getStructure
 
-// relative
+// concated ones
+web().goto('https://www.google.com').getStatus // in this case your getting the status of google.com
+web().goto('https://www.pornhub.com').getStructure // not the best example, as goto opens the web browser, but this grabs the HTML structure of the provided URL
+// in order to do that properly you'd do:
+web().request(web().getStructure to '66.254.114.41') // this doesn't open the web browser and stil grabs the HTML structure of the provided IP
+// the same applies with getStatus, if you have a say sensitive URL and you want to check it's HTTP status
+web().request(web().getStatus to '66.254.114.41') // this returns the HTTP status of that rather sensitive IP
+
+
+// relative (type relationship/type checking e.g asking is i a relative of m)
 
 if (i == 1 and i rel m): 
  // do soemthing
@@ -238,15 +251,5 @@ ui.createPage(background_color[/*hex code here*/], text_color[/*hex code here*/]
         end
     end
 end
-
-
-
-
-
-
-
-
-
-
 
 @EOF // how you end a program
