@@ -1,7 +1,9 @@
+/*NLScript Spec : Natural Language Script*/
+
 @BOF // how you begin a program
 $os
 $web
-$ui 
+$ui // import statement
 // imports like os, web, ui
 
 // function
@@ -251,5 +253,15 @@ ui.createPage(background_color[/*hex code here*/], text_color[/*hex code here*/]
         end
     end
 end
+
+
+
+
+
+
+
+
+
+
 
 @EOF // how you end a program
