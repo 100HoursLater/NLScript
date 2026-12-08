@@ -1,4 +1,4 @@
-/*NLScript Spec : Natural Language Script*/
+/*NLScript Spec : Natural Language Script : interpreted*/
 
 @BOF // how you begin a program
 // import statement(s):
