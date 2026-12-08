@@ -31,7 +31,7 @@ end else:
  // do something
 end 
 
-for i = 1; i less-than-equals 100; i++: 
+for i, i in loop(1,100): 
     if (i mod 15 == 0):
      puts "FizzBuzz"
     end elif (i mod 3 == 0):
@@ -69,13 +69,13 @@ div // divide
 mod // modulo 
 neg // negate
 
-less-than // <
-more-than // >
-less-than-equals // <=
-more-than-equals // >=
+< // less than
+> // more than
+<= // <=
+>= // >=
 
-comp-assign-add // +=
-comp-assign-sub // -=
++= // +=
+-= // -=
 
 and // logical AND
 or // logical OR
@@ -301,7 +301,17 @@ end
  end
 
 
+// for loop explainer
 
+// in classical language they use ++ and --, to decide whether the value goes up or down
+// however in NLScript, it works a bit differently:
+
+for i, // this is the init step for the variable
+for i, i in loop(): // this is the loop
+end
+
+loop(1, sub 100) // this is equivalent of -- 
+loop(1, 100) // this is equivalent of ++
 
 // <----------------------------->
 
