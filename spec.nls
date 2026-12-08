@@ -1,4 +1,4 @@
-/*NLScript Spec : Natural Language Script : interpreted*/
+/*NLScript Spec : Natural Language Script*/
 
 @BOF // how you begin a program
 // import statement(s):
@@ -117,7 +117,7 @@ web().request(web().getStructure to '66.254.114.41') // this doesn't open the we
 // the same applies with getStatus, if you have a say sensitive URL and you want to check it's HTTP status
 web().request(web().getStatus to '66.254.114.41') // this returns the HTTP status of that rather sensitive IP
 
-// web cyber security 
+// cyber security 
 web().whois('URL here') // this returns the whois on a specific URL
 web().ping('ip address here') // this pings the IP address
 web().userAgent // on it's own this returns you user agent
@@ -194,7 +194,7 @@ w.regexp(/A-Za-z0-9/).split(/*index here e.g 5 (middle)*/).remove("string to rem
 
 // text
 
-w.at(/*index here e.g -1 (very end)*/)
+w.at(/*index here e.g sub 1 (very end)*/)
 w.concat("string here" add "string here")
 w.subcat("string here" sub "string here")
 w.lenOfString // this return the integer length of a string
