@@ -2,9 +2,11 @@
 
 @BOF // how you begin a program
 // import statement(s):
-$os
-$web
-$ui 
+$os // os specific commands
+$web // web/HTTP related commands
+$ui // native UI Library
+$vb // virutalbox library
+$cs // cybersecurity library
 // imports like os, web, ui
 
 // function
@@ -115,6 +117,27 @@ web().request(web().getStructure to '66.254.114.41') // this doesn't open the we
 // the same applies with getStatus, if you have a say sensitive URL and you want to check it's HTTP status
 web().request(web().getStatus to '66.254.114.41') // this returns the HTTP status of that rather sensitive IP
 
+// cyber security 
+web().whois('URL here') // this returns the whois on a specific URL
+web().ping('ip address here') // this pings the IP address
+web().userAgent // on it's own this returns you user agent
+web().userAgent().spoof = ['original user agent here e.g web.userAgent to simplify it' to 'new user agent here e.g Mozilla/5.0 (iPhone; CPU iPhone OS 11_3_1 like Mac OS X) AppleWebKit/603.1.30 (KHTML, like Gecko) Version/10.0 Mobile/14E304 Safari/602.1']
+web().getServerSpecs('ip Address') // this returns the specs of the machine running the website
+web().trace('ip address', 'port here') // this returns all the connections on that connection and port
+web().curl("URL Here" to 'valid path') // downloads whatever files the site holds 
+
+/*NLScript also holds VM specific commands (needs a valid installtion of VirtualBox)*/
+vb().spinUp('input VM name e.g win11')
+vb().shutDown('input VM name e.g win11')
+vb().run('file name here', 'path here')
+
+// NLScript also holds Cybersecurity related constructs (requires Ghirda)
+cs().analyse('file name here', 'path here').lang_type // this returns the language the program was written in
+cs().analyse('file name here', 'path here').make_sense_of // this spits out pseudo-C for the person to analyse 
+cs().analyse('file name here', 'path here') // this spits out the Assembly of the program
+cs().firewallBypass('file name here', 'path here') // this allows a specific app to bypass the firewall
+
+
 
 // relative (type relationship/type checking e.g asking is i a relative of m)
 
@@ -148,7 +171,7 @@ end
 
 // loops
 
-d = ['a',1,2.0];
+d = ['a',1,2.0]
 
 for_each d.members: 
  // goes through the array
