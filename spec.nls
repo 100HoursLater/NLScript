@@ -1,9 +1,10 @@
 /*NLScript Spec : Natural Language Script*/
 
 @BOF // how you begin a program
+// import statement(s):
 $os
 $web
-$ui // import statement
+$ui 
 // imports like os, web, ui
 
 // function
@@ -255,13 +256,30 @@ ui.createPage(background_color[/*hex code here*/], text_color[/*hex code here*/]
 end
 
 
+// expanded object example:
+    xy = {
+        h = 1
+        r = 1.0
+    }
+
+    xy.h // accesses the h property of the object
+
+// expanded array example:
+    yx = [1.0,"hello,World"]
+
+ // many different ways of accessing the array
+
+ // flat statement
+ yx.members
+
+ // for each loop
+
+ for_each yx.members:
+ end
 
 
 
 
-
-
-
-
+// <----------------------------->
 
 @EOF // how you end a program
