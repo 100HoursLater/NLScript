@@ -117,7 +117,7 @@ web().request(web().getStructure to '66.254.114.41') // this doesn't open the we
 // the same applies with getStatus, if you have a say sensitive URL and you want to check it's HTTP status
 web().request(web().getStatus to '66.254.114.41') // this returns the HTTP status of that rather sensitive IP
 
-// cyber security 
+// web cyber security 
 web().whois('URL here') // this returns the whois on a specific URL
 web().ping('ip address here') // this pings the IP address
 web().userAgent // on it's own this returns you user agent
