@@ -253,6 +253,7 @@ ui.createPage(background_color[/*hex code here*/], text_color[/*hex code here*/]
     end
 
     ui.style():
+        ui.style().import = [@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');]
         header_1:
          font_family: 'Noto Sans', sans_serif
          font_weight: 900px
