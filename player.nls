@@ -1,17 +1,17 @@
 @BOF
-class Player {
-    struct info {
+class Player:
+    struct info:
         health = 100.0
         speed = 650.0
         points = 0
-    }
+    end
 
     def calcHealth():
         if (info.health == 0.0):
             puts "You Died"
         end elif (info.health < 50.0):
             puts "You're damaged"
-        end elif (info.heatlh < 90.0):
+        end elif (info.health < 90.0):
             puts "Not Damaged"
         end
 
@@ -38,5 +38,5 @@ class Player {
             puts info.points
         end
     end
-}
+end
 @EOF
