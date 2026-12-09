@@ -249,7 +249,7 @@ ui.createPage(background_color[/*hex code here*/], text_color[/*hex code here*/]
  paragraph, id = "myPtext": "Ni hao"
 
     button(background_color[/*hex code here*/], button_text = "", id = "id_here").button_action:
-     // do something
+     ui.getElementById('myH1text').text = "Hello, World!"
     end
 
     ui.style():
