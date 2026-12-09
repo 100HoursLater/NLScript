@@ -123,7 +123,7 @@ web().ping('ip address here') // this pings the IP address
 web().userAgent // on it's own this returns you user agent
 web().userAgent().spoof = ['original user agent here e.g web.userAgent to simplify it' to 'new user agent here e.g Mozilla/5.0 (iPhone; CPU iPhone OS 11_3_1 like Mac OS X) AppleWebKit/603.1.30 (KHTML, like Gecko) Version/10.0 Mobile/14E304 Safari/602.1']
 web().getServerSpecs('ip Address') // this returns the specs of the machine running the website
-web().trace('ip address', 'port here') // this returns all the connections on that connection and port
+web().trace('ip address', 'port here') // this returns all the connections on that IP Address and port
 web().curl("URL Here" to 'valid path') // downloads whatever files the site holds 
 
 /*NLScript also holds VM specific commands (needs a valid installtion of VirtualBox)*/
