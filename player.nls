@@ -1,0 +1,42 @@
+@BOF
+class Player {
+    struct info {
+        health = 100.0
+        speed = 650.0
+        points = 0
+    }
+
+    def calcHealth():
+        if (info.health == 0.0):
+            puts "You Died"
+        end elif (info.health < 50.0):
+            puts "You're damaged"
+        end elif (info.heatlh < 90.0):
+            puts "Not Damaged"
+        end
+
+        while(true):
+            puts info.health
+        end
+    end
+
+    def calcSpeed():
+        if (info.speed > 650.0):
+            puts "NO SPEEDING"
+            info.speed = 650.0
+        end elif (info.speed < 0.0):
+            puts "AH!"
+            info.speed = 0.0
+        end
+    end
+
+    // Inventing syntax here, this is not native NLScript
+
+    def calcPoints():
+        if (input.keypressed("K")):
+            info.points += 1
+            puts info.points
+        end
+    end
+}
+@EOF
